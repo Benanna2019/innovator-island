@@ -15,8 +15,8 @@ importers:
         specifier: ^0.3.4
         version: 0.3.4(convex@1.46.0(react@19.3.1))(react@19.3.1)(typescript@5.9.3)(zod@4.6.7)
       '@convex-dev/auth':
-        specifier: ^0.0.92
-        version: 0.0.92(@auth/core@0.37.0)(convex@1.46.0(react@19.3.1))(react@19.3.1)
+        specifier: ^0.0.95
+        version: 0.0.95(@auth/core@0.37.0)(convex@1.46.0(react@19.3.1))(react@19.3.1)
       '@convex-dev/rate-limiter':
         specifier: ^0.4.3
         version: 0.4.3(convex@1.46.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@5.9.3)(zod@4.6.7)
@@ -369,11 +369,11 @@ packages:
     peerDependencies:
       convex: ^1.43.0
 
-  '@convex-dev/auth@0.0.92':
-    resolution: {integrity: sha512-tNRIMTDxi2vrbT+3vz1FgNR1321IfIBDDBy59zul7E1DyzWQKoU0OzgFqWbiVm3o8gn0eQsYTU3UHNRX9kp3wQ==}
+  '@convex-dev/auth@0.0.95':
+    resolution: {integrity: sha512-LgUujfXRm7FcdYpTozjn0MHdVFxaxvZdWVFOQEkrL4AkY+k/8E8B4EFjJOG9S8Pq6QWfLJ8MCObeMJg0hAfKzA==}
     hasBin: true
     peerDependencies:
-      '@auth/core': ^0.37.0
+      '@auth/core': ^0.41.1
       convex: ^1.17.0
       react: ^18.2.0 || ^19.0.0-0
     peerDependenciesMeta:
@@ -3119,7 +3119,7 @@ snapshots:
       - typescript
       - zod
 
-  '@convex-dev/auth@0.0.92(@auth/core@0.37.0)(convex@1.46.0(react@19.3.1))(react@19.3.1)':
+  '@convex-dev/auth@0.0.95(@auth/core@0.37.0)(convex@1.46.0(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@auth/core': 0.37.0
       '@oslojs/crypto': 1.0.1
